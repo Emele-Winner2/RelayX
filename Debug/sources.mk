@@ -24,10 +24,7 @@ C_DEPS :=
 SUBDIRS := \
 Core/Src \
 Core/Startup \
+Core/drivers/Audio_library \
+Core/drivers/Nrf24_library \
 Drivers/STM32F4xx_HAL_Driver/Src \
-Drivers/stm32_hal_nrf24_library-main \
-Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src \
-Middlewares/ST/STM32_USB_Device_Library/Core/Src \
-USB_DEVICE/App \
-USB_DEVICE/Target \
 

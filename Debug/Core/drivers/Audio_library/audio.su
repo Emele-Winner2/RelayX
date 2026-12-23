@@ -1,0 +1,9 @@
+../Core/drivers/Audio_library/audio.c:19:6:Audio_Ring_Init	8	static
+../Core/drivers/Audio_library/audio.c:26:6:Audio_Ring_Push	24	static,ignoring_inline_asm
+../Core/drivers/Audio_library/audio.c:36:17:Audio_Ring_Pop	16	static
+../Core/drivers/Audio_library/audio.c:46:13:fill_dma_half	32	static
+../Core/drivers/Audio_library/audio.c:52:6:I2S_Audio_Init	8	static
+../Core/drivers/Audio_library/audio.c:59:6:I2S_Audio_Capture	16	static
+../Core/drivers/Audio_library/audio.c:73:6:HAL_I2S_RxCpltCallback	16	static
+../Core/drivers/Audio_library/audio.c:83:6:HAL_I2S_TxHalfCpltCallback	16	static
+../Core/drivers/Audio_library/audio.c:89:6:HAL_I2S_TxCpltCallback	16	static
